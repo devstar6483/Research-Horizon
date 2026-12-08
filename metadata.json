@@ -1,0 +1,6 @@
+{
+  "name": "DSTL Horizon",
+  "description": "AI-assisted defence science horizon scanning and dual-use threat forecasting mockup with simulated security clearance controls and global research origin mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
